@@ -9,7 +9,7 @@ BlendTree:
   m_Name: Blend Tree
   m_Childs:
   - serializedVersion: 2
-    m_Motion: {fileID: -203655887218126122, guid: 2c61cf693fc5ab545897061e25d16069, type: 3}
+    m_Motion: {fileID: -8608954162380373286, guid: 9a6c4d2e60924474184e7c9e8ca8cff3, type: 3}
     m_Threshold: 0
     m_Position: {x: 0, y: 0}
     m_TimeScale: 1
@@ -17,7 +17,7 @@ BlendTree:
     m_DirectBlendParameter: Speed
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -203655887218126122, guid: 3974839e8aeceeb46bbf33a6c99ea19d, type: 3}
+    m_Motion: {fileID: -8608954162380373286, guid: 9a6c4d2e60924474184e7c9e8ca8cff3, type: 3}
     m_Threshold: 0.15
     m_Position: {x: 0, y: 0}
     m_TimeScale: 1
@@ -25,7 +25,7 @@ BlendTree:
     m_DirectBlendParameter: Speed
     m_Mirror: 0
   - serializedVersion: 2
-    m_Motion: {fileID: -203655887218126122, guid: 04710f2a54fb25b40bf831c3b6fdfc98, type: 3}
+    m_Motion: {fileID: -8608954162380373286, guid: 9a6c4d2e60924474184e7c9e8ca8cff3, type: 3}
     m_Threshold: 0.85
     m_Position: {x: 0, y: 0}
     m_TimeScale: 1
@@ -117,7 +117,7 @@ AnimatorStateMachine:
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: -4060964510474919541}
-    m_Position: {x: 290, y: 230, z: 0}
+    m_Position: {x: 300, y: 230, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions: []
   m_EntryTransitions:

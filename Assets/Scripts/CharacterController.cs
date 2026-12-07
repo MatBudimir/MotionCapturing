@@ -31,6 +31,7 @@ public class Player : MonoBehaviour
     private float currentSpeed;
     private float verticalVelocity;
     private int facing = 1;
+    public MovementMode movementMode = MovementMode.Walking;
 
     private void Awake()
     {
