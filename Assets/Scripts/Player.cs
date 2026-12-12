@@ -5,9 +5,10 @@ public class Player : MonoBehaviour
 {
     [Header("References")]
     private Transform characterTransform;
-    private Animator animator;
+    [SerializeField] private Animator animator;
     [SerializeField] private InputActionReference moveAction;
     [SerializeField] public InputActionReference climbAction;
+    [SerializeField] public InputActionReference crouchAction;
 
     [Header("Movement Modes")]
     public MovementMode movementMode = MovementMode.Walking;
@@ -22,7 +23,7 @@ public class Player : MonoBehaviour
     private static readonly int animSpeed = Animator.StringToHash("Speed");
     private static readonly int animMode = Animator.StringToHash("MovementMode");
 
-    private CharacterController controller;
+    public CharacterController controller;
     private Vector2 velocity;
     private int facingDirection = 1;
 
@@ -33,11 +34,6 @@ public class Player : MonoBehaviour
         if (characterTransform == null && transform.childCount > 0)
         {
             characterTransform = transform.GetChild(0);
-        }
-
-        if (animator == null && characterTransform != null)
-        {
-            animator = characterTransform.GetComponent<Animator>();
         }
     }
 
@@ -61,6 +57,18 @@ public class Player : MonoBehaviour
 
         RotateCharacter(deltaTime);
         UpdateAnimator(deltaTime);
+
+        if (crouchAction != null && crouchAction.action != null && crouchAction.action.triggered){
+            
+            if (movementMode == MovementMode.Crouching)
+            {
+                movementMode = MovementMode.Walking;
+            }
+            else
+            {
+                movementMode = MovementMode.Crouching;
+            }
+        }
     }
 
     // This method reads the movement input and returns it as a Vector2.
@@ -126,14 +134,39 @@ public class Player : MonoBehaviour
     // This method rotates the character to face the direction of movement.
     private void RotateCharacter(float deltaTime)
     {
-        Vector3 lookDirection = new Vector3(facingDirection, 0f, 0f);
-        Quaternion targetRotation = Quaternion.LookRotation(lookDirection, Vector3.up);
-        characterTransform.rotation = Quaternion.RotateTowards(characterTransform.rotation, targetRotation, turnSpeed * deltaTime);
+        switch (movementMode)
+        {
+            case MovementMode.Crouching:
+                Vector3 lookDirection = new Vector3(facingDirection, 0f, 0f);
+                Quaternion targetRotation = Quaternion.LookRotation(lookDirection, Vector3.up);
+                characterTransform.rotation = Quaternion.RotateTowards(characterTransform.rotation, targetRotation, turnSpeed / 2 * deltaTime);
+                return;
+            case MovementMode.Climbing:
+                lookDirection = new Vector3(0f, 0f, 1f);
+                targetRotation = Quaternion.LookRotation(lookDirection, Vector3.up);
+                characterTransform.rotation = Quaternion.RotateTowards(characterTransform.rotation, targetRotation, turnSpeed * deltaTime);
+                return;
+            case MovementMode.Swimming:
+                lookDirection = new Vector3(facingDirection, 0f, 0f);
+                targetRotation = Quaternion.LookRotation(lookDirection, Vector3.up);
+                characterTransform.rotation = Quaternion.RotateTowards(characterTransform.rotation, targetRotation, turnSpeed / 3 * deltaTime);
+                return;
+            default:
+                lookDirection = new Vector3(facingDirection, 0f, 0f);
+                targetRotation = Quaternion.LookRotation(lookDirection, Vector3.up);
+                characterTransform.rotation = Quaternion.RotateTowards(characterTransform.rotation, targetRotation, turnSpeed * deltaTime);
+                return;
+        }
     }
 
     // This method updates the facing direction based on the horizontal input.
     private void UpdateFacingDirection(float horizontalInput)
     {
+        if (movementMode == MovementMode.Climbing)
+        {
+            return;
+        }
+
         if (horizontalInput > 0f)
         {
             facingDirection = 1;
@@ -148,7 +181,12 @@ public class Player : MonoBehaviour
     private void UpdateAnimator(float deltaTime)
     {
         animator.SetFloat(animSpeed, Mathf.Clamp01(GetMovementSpeed() / maxSpeed), 0.1f, deltaTime);
-        animator.SetInteger(animMode, (int)movementMode);
+        int mode = (int)movementMode;
+        // Walking      =   0
+        // Swimming     =   1
+        // Climbing     =   2
+        // Crouching    =   3
+        animator.SetInteger(animMode, mode);
     }
 
     // This method calculates the movement speed based on the current movement mode and velocity.

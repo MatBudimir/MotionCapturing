@@ -12,9 +12,17 @@ public class Ladder : MonoBehaviour
 
         if (isPlayerInArea && player.climbAction.action.triggered)
         {
+
             if (player != null)
             {
-                player.movementMode = MovementMode.Climbing;
+                if (player.movementMode == MovementMode.Climbing && player.controller.isGrounded)
+                {
+                    player.movementMode = MovementMode.Walking;
+            }
+                else
+                {
+                    player.movementMode = MovementMode.Climbing;
+                }
             }
         }
     }

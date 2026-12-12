@@ -231,6 +231,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &54086018 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 7150702348460508545, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+  m_PrefabInstance: {fileID: 355100179150843823}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -631,23 +636,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1284462983 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4004111564279481050, guid: 118686350da3f254eb1c1d29cef4e3a0, type: 3}
-  m_PrefabInstance: {fileID: 1887629775879552223}
+--- !u!143 &1185143128 stripped
+CharacterController:
+  m_CorrespondingSourceObject: {fileID: 2379904741136841740, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+  m_PrefabInstance: {fileID: 355100179150843823}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1284462986
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1284462983}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 693509543059d9b4b866952271d78f2a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Ladder
 --- !u!1 &1411992348
 GameObject:
   m_ObjectHideFlags: 0
@@ -919,8 +912,8 @@ Transform:
   m_GameObject: {fileID: 2035605664}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2.12, z: 4.98}
-  m_LocalScale: {x: 41.29391, y: 8.4285, z: 2.1536727}
+  m_LocalPosition: {x: 0, y: 6.34, z: 4.98}
+  m_LocalScale: {x: 146.75443, y: 58.341843, z: 1.5643847}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -934,9 +927,37 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 626838479333706391, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 54086018}
+    - target: {fileID: 626838479333706391, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: controller
+      value: 
+      objectReference: {fileID: 1185143128}
+    - target: {fileID: 626838479333706391, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
       propertyPath: climbAction
       value: 
       objectReference: {fileID: -2099379676528639254, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    - target: {fileID: 626838479333706391, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: crouchAction
+      value: 
+      objectReference: {fileID: 7040659881675835329, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    - target: {fileID: 626838479333706391, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: 'modes.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 738090d34c32c28429b01c556d5ce45e, type: 2}
+    - target: {fileID: 626838479333706391, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: 'modes.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 1e43a0a5aed62364e9f1b93a5cf5ff6e, type: 2}
+    - target: {fileID: 626838479333706391, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: 'modes.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 1c125c7dba68c45499ba8ea6e374ecaf, type: 2}
+    - target: {fileID: 626838479333706391, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: 'modes.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 519251dc2c735d941a042c7f852100ee, type: 2}
     - target: {fileID: 3729471954969355515, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -976,6 +997,20 @@ PrefabInstance:
     - target: {fileID: 3729471954969355515, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4553173172192419982, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: m_Antialiasing
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7150702348460508545, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
+      propertyPath: m_WarningMessage
+      value: "\nBinding warning: Some generic clip(s) animate transforms that are
+        already bound by a Humanoid avatar. These transforms can only be changed
+        by Humanoid clips.\n\tTransform 'mixamorig:Hips'\n\tTransform 'mixamorig:LeftFoot'\n\tTransform
+        'mixamorig:Spine1'\n\tTransform 'mixamorig:LeftToeBase'\n\tTransform 'mixamorig:RightArm'\n\tTransform
+        'mixamorig:LeftLeg'\n\tTransform 'mixamorig:LeftShoulder'\n\tTransform 'mixamorig:RightFoot'\n\tTransform
+        'mixamorig:Head'\n\tTransform 'mixamorig:LeftUpLeg'\n\tand more ...\n\tFrom
+        animation clip 'Crouch_Walk'\n\tFrom animation clip 'Crouch_Walk'"
       objectReference: {fileID: 0}
     - target: {fileID: 7201315117047843936, guid: ca28337d1b30c97458c47cd9d32be4f1, type: 3}
       propertyPath: m_Name
@@ -1008,7 +1043,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5690877769335956713, guid: 118686350da3f254eb1c1d29cef4e3a0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 3.57
+      value: 0.87
       objectReference: {fileID: 0}
     - target: {fileID: 5690877769335956713, guid: 118686350da3f254eb1c1d29cef4e3a0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -1041,10 +1076,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4004111564279481050, guid: 118686350da3f254eb1c1d29cef4e3a0, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1284462986}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 118686350da3f254eb1c1d29cef4e3a0, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
