@@ -9,10 +9,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f0352597e503ca49b5c4b0d5c48a9b6, type: 3}
+  m_Script: {fileID: 11500000, guid: f0eae560b484ed545acb56b1fa1921a2, type: 3}
   m_Name: Crouching
   m_EditorClassIdentifier: Assembly-CSharp::ModeSettings
-  maxSpeed: 4
+  maxSpeed: 3
   verticalGravity: -20
-  canMoveHorizontally: 0
-  canMoveVertically: 1
+  canMoveHorizontally: 1
+  canMoveVertically: 0

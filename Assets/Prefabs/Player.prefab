@@ -210,6 +210,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CharacterController
   moveAction: {fileID: -1680190386980627800, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  climbAction: {fileID: 0}
   movementMode: 0
   modes:
   - {fileID: 11400000, guid: 84eb4b6dacabb6142a49eb4e093a7eeb, type: 2}
