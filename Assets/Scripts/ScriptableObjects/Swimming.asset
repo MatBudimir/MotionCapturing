@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Swimming
   m_EditorClassIdentifier: Assembly-CSharp::ModeSettings
   maxSpeed: 5.5
-  verticalGravity: 10
+  verticalGravity: 0
   canMoveHorizontally: 1
   canMoveVertically: 1
