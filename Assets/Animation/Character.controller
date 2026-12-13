@@ -160,6 +160,37 @@ AnimatorState:
   m_MirrorParameter: 
   m_CycleOffsetParameter: 
   m_TimeParameter: 
+--- !u!206 &-7130796085028462375
+BlendTree:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Blend Tree
+  m_Childs:
+  - serializedVersion: 2
+    m_Motion: {fileID: 8042507278534285986, guid: 338273e23f513ea4582588324948251e, type: 3}
+    m_Threshold: 0
+    m_Position: {x: 0, y: 0}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Speed
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 6791232738462702016, guid: 9a6c4d2e60924474184e7c9e8ca8cff3, type: 3}
+    m_Threshold: 9
+    m_Position: {x: 0, y: 0}
+    m_TimeScale: 0.5
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Speed
+    m_Mirror: 0
+  m_BlendParameter: Speed
+  m_BlendParameterY: Speed
+  m_MinThreshold: 0
+  m_MaxThreshold: 9
+  m_UseAutomaticThresholds: 0
+  m_NormalizedBlendValues: 0
+  m_BlendType: 0
 --- !u!206 &-6254387400835303927
 BlendTree:
   m_ObjectHideFlags: 1
@@ -369,6 +400,32 @@ AnimatorStateTransition:
   m_InterruptionSource: 0
   m_OrderedInterruption: 1
   m_CanTransitionToSelf: 1
+--- !u!1102 &-2810929794335382529
+AnimatorState:
+  serializedVersion: 6
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Blend Tree
+  m_Speed: 1
+  m_CycleOffset: 0
+  m_Transitions: []
+  m_StateMachineBehaviours: []
+  m_Position: {x: 50, y: 50, z: 0}
+  m_IKOnFeet: 0
+  m_WriteDefaultValues: 1
+  m_Mirror: 0
+  m_SpeedParameterActive: 0
+  m_MirrorParameterActive: 0
+  m_CycleOffsetParameterActive: 0
+  m_TimeParameterActive: 0
+  m_Motion: {fileID: 5416185893666767533}
+  m_Tag: 
+  m_SpeedParameter: 
+  m_MirrorParameter: 
+  m_CycleOffsetParameter: 
+  m_TimeParameter: 
 --- !u!1102 &-1592027317677431674
 AnimatorState:
   serializedVersion: 6
@@ -585,10 +642,13 @@ AnimatorController:
     m_Name: Upper Bpdy
     m_StateMachine: {fileID: 5501287349421738641}
     m_Mask: {fileID: 31900000, guid: 666fa5eacc1583e48bf8dc168f5e7602, type: 2}
-    m_Motions: []
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: 5773492831873751893}
+      m_Motion: {fileID: -7130796085028462375}
     m_Behaviours: []
     m_BlendingMode: 0
-    m_SyncedLayerIndex: -1
+    m_SyncedLayerIndex: 0
     m_DefaultWeight: 1
     m_IKPass: 0
     m_SyncedLayerAffectsTiming: 0
@@ -597,23 +657,44 @@ AnimatorController:
     m_Name: Head
     m_StateMachine: {fileID: -9071996673443723220}
     m_Mask: {fileID: 31900000, guid: cd65167f6cbae3149a7f5756424f05b3, type: 2}
-    m_Motions: []
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: -3798945817697679992}
+      m_Motion: {fileID: -245441145157294970, guid: b1e5e584209882c438ecba5dbef31eb5, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: -1592027317677431674}
+      m_Motion: {fileID: -7833822941507725128, guid: f98a0e5efd4394c48ac7b2337b8904d1, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: -9111882903759077248}
+      m_Motion: {fileID: -203655887218126122, guid: 7fb23177a1300e9448c31f9e6b361468, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: 5773492831873751893}
+      m_Motion: {fileID: 8042507278534285986, guid: 338273e23f513ea4582588324948251e, type: 3}
     m_Behaviours: []
     m_BlendingMode: 0
-    m_SyncedLayerIndex: -1
-    m_DefaultWeight: 0.2
-    m_IKPass: 1
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
+    m_IKPass: 0
     m_SyncedLayerAffectsTiming: 0
     m_Controller: {fileID: 9100000}
   - serializedVersion: 5
     m_Name: Hands
     m_StateMachine: {fileID: -71543006739391361}
     m_Mask: {fileID: 31900000, guid: 0f3a1cbe5dfd7c5429e62a3c4cce8f9b, type: 2}
-    m_Motions: []
+    m_Motions:
+    - serializedVersion: 2
+      m_State: {fileID: 5773492831873751893}
+      m_Motion: {fileID: -203655887218126122, guid: 9708c5a7907fcf941b37c7cda55981a7, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: -9111882903759077248}
+      m_Motion: {fileID: -203655887218126122, guid: accd23279b5fad943a3328c984ac5376, type: 3}
+    - serializedVersion: 2
+      m_State: {fileID: -3798945817697679992}
+      m_Motion: {fileID: -203655887218126122, guid: accd23279b5fad943a3328c984ac5376, type: 3}
     m_Behaviours: []
     m_BlendingMode: 0
-    m_SyncedLayerIndex: -1
-    m_DefaultWeight: 0.34
+    m_SyncedLayerIndex: 0
+    m_DefaultWeight: 1
     m_IKPass: 0
     m_SyncedLayerAffectsTiming: 0
     m_Controller: {fileID: 9100000}
@@ -707,6 +788,45 @@ AnimatorStateMachine:
   m_ExitPosition: {x: 30, y: 290, z: 0}
   m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
   m_DefaultState: {fileID: -7166034822845114076}
+--- !u!206 &5416185893666767533
+BlendTree:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Blend Tree
+  m_Childs:
+  - serializedVersion: 2
+    m_Motion: {fileID: 8042507278534285986, guid: 338273e23f513ea4582588324948251e, type: 3}
+    m_Threshold: 0
+    m_Position: {x: 0, y: 0}
+    m_TimeScale: 1
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Speed
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 671135634472485062, guid: 9a6c4d2e60924474184e7c9e8ca8cff3, type: 3}
+    m_Threshold: 0.5
+    m_Position: {x: 0, y: 0}
+    m_TimeScale: 0.5
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Speed
+    m_Mirror: 0
+  - serializedVersion: 2
+    m_Motion: {fileID: 6791232738462702016, guid: 9a6c4d2e60924474184e7c9e8ca8cff3, type: 3}
+    m_Threshold: 1
+    m_Position: {x: 0, y: 0}
+    m_TimeScale: 0.5
+    m_CycleOffset: 0
+    m_DirectBlendParameter: Speed
+    m_Mirror: 0
+  m_BlendParameter: Speed
+  m_BlendParameterY: Speed
+  m_MinThreshold: 0
+  m_MaxThreshold: 1
+  m_UseAutomaticThresholds: 0
+  m_NormalizedBlendValues: 0
+  m_BlendType: 0
 --- !u!1107 &5501287349421738641
 AnimatorStateMachine:
   serializedVersion: 7
@@ -715,7 +835,10 @@ AnimatorStateMachine:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Upper Bpdy
-  m_ChildStates: []
+  m_ChildStates:
+  - serializedVersion: 1
+    m_State: {fileID: -2810929794335382529}
+    m_Position: {x: 300, y: 110, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions: []
   m_EntryTransitions: []
@@ -725,7 +848,7 @@ AnimatorStateMachine:
   m_EntryPosition: {x: 50, y: 120, z: 0}
   m_ExitPosition: {x: 800, y: 120, z: 0}
   m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
-  m_DefaultState: {fileID: 0}
+  m_DefaultState: {fileID: -2810929794335382529}
 --- !u!1101 &5546611963408539006
 AnimatorStateTransition:
   m_ObjectHideFlags: 1
@@ -858,7 +981,7 @@ BlendTree:
     m_Motion: {fileID: -203655887218126122, guid: ce0f3cb146df9ae489da3d82915d61d5, type: 3}
     m_Threshold: 1
     m_Position: {x: 0, y: 0}
-    m_TimeScale: 1.1
+    m_TimeScale: 1
     m_CycleOffset: 0
     m_DirectBlendParameter: Speed
     m_Mirror: 0
