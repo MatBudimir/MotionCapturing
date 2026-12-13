@@ -18,7 +18,7 @@ public class Player : MonoBehaviour
     private bool canMoveHorizontally;
     private bool canMoveVertically;
 
-    [Header("Arschbombe")]
+    [Header("Cannonball")]
     [SerializeField] private LayerMask waterLayer;
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private float fallThreshold = -3f;
@@ -29,6 +29,7 @@ public class Player : MonoBehaviour
     [SerializeField] private float settleSpeed = 5f;      // wie schnell er sich auf Schwimmhöhe einpendelt
     [SerializeField] private float splashDrag = 15f;      // wie schnell der Eintauchschwung abgebremst wird
     [SerializeField] private float buoyancySpeed = 1.5f;  // wie schnell er von selbst nach oben treibt
+    [SerializeField] private float swimTilt = 15f;        // Neigung im Wasser in Grad, Kopf höher als Beine
 
     private float splashVelocity;
 
@@ -36,7 +37,7 @@ public class Player : MonoBehaviour
 
     private static readonly int animSpeed = Animator.StringToHash("Speed");
     private static readonly int animMode = Animator.StringToHash("MovementMode");
-    private static readonly int animCannonball = Animator.StringToHash("Arschbombe");
+    private static readonly int animCannonball = Animator.StringToHash("Cannonball");
 
     public CharacterController controller;
     private Vector2 velocity;
@@ -187,7 +188,7 @@ public class Player : MonoBehaviour
         }
     }
 
-    // This method decides whether the player is falling into water (Arschbombe).
+    // This method decides whether the player is falling into water (cannonball).
     private void UpdateCannonball()
     {
         if (movementMode == MovementMode.Swimming ||
@@ -213,7 +214,7 @@ public class Player : MonoBehaviour
                 waterCheckDistance, waterLayer, QueryTriggerInteraction.Collide))
             return false;
 
-        // Liegt Boden zwischen Spieler und Wasser? Dann keine Arschbombe.
+        // Liegt Boden zwischen Spieler und Wasser? Dann keine Cannonball.
         bool groundInBetween = Physics.Raycast(origin, Vector3.down,
             waterHit.distance, groundLayer, QueryTriggerInteraction.Ignore);
 
@@ -237,7 +238,12 @@ public class Player : MonoBehaviour
                 return;
             case MovementMode.Swimming:
                 lookDirection = new Vector3(facingDirection, 0f, 0f);
-                targetRotation = Quaternion.LookRotation(lookDirection, Vector3.up);
+
+                // Beim Abtauchen Kopf nach unten, sonst Kopf nach oben
+                float tilt = velocity.y < -0.5f ? -swimTilt : swimTilt;
+
+                targetRotation = Quaternion.LookRotation(lookDirection, Vector3.up)
+                               * Quaternion.Euler(-tilt, 0f, 0f);
                 characterTransform.rotation = Quaternion.RotateTowards(characterTransform.rotation, targetRotation, turnSpeed / 3 * deltaTime);
                 return;
             default:
