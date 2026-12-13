@@ -18,14 +18,32 @@ public class Player : MonoBehaviour
     private bool canMoveHorizontally;
     private bool canMoveVertically;
 
+    [Header("Arschbombe")]
+    [SerializeField] private LayerMask waterLayer;
+    [SerializeField] private LayerMask groundLayer;
+    [SerializeField] private float fallThreshold = -3f;
+    [SerializeField] private float waterCheckDistance = 50f;
+
+    [Header("Swimming")]
+    [SerializeField] private float surfaceOffset = 1.2f; // wie tief der Pivot unter der Oberfläche schwimmt
+    [SerializeField] private float settleSpeed = 5f;      // wie schnell er sich auf Schwimmhöhe einpendelt
+    [SerializeField] private float splashDrag = 15f;      // wie schnell der Eintauchschwung abgebremst wird
+    [SerializeField] private float buoyancySpeed = 1.5f;  // wie schnell er von selbst nach oben treibt
+
+    private float splashVelocity;
+
     private float turnSpeed = 720f;
 
     private static readonly int animSpeed = Animator.StringToHash("Speed");
     private static readonly int animMode = Animator.StringToHash("MovementMode");
+    private static readonly int animCannonball = Animator.StringToHash("Arschbombe");
 
     public CharacterController controller;
     private Vector2 velocity;
     private int facingDirection = 1;
+
+    private Water currentWater;
+    private bool isCannonballing;
 
     private void Awake()
     {
@@ -56,10 +74,14 @@ public class Player : MonoBehaviour
         controller.Move(motion);
 
         RotateCharacter(deltaTime);
+        UpdateCannonball();
         UpdateAnimator(deltaTime);
 
-        if (crouchAction != null && crouchAction.action != null && crouchAction.action.triggered){
-            
+        // Ducken nur an Land erlauben, nicht beim Klettern oder Schwimmen
+        bool canToggleCrouch = movementMode == MovementMode.Walking || movementMode == MovementMode.Crouching;
+
+        if (canToggleCrouch && crouchAction != null && crouchAction.action != null && crouchAction.action.triggered)
+        {
             if (movementMode == MovementMode.Crouching)
             {
                 movementMode = MovementMode.Walking;
@@ -69,6 +91,27 @@ public class Player : MonoBehaviour
                 movementMode = MovementMode.Crouching;
             }
         }
+    }
+
+    // This method is called by Water when the player enters a water trigger.
+    public void EnterWater(Water water)
+    {
+        currentWater = water;
+        movementMode = MovementMode.Swimming;
+        splashVelocity = Mathf.Min(velocity.y, 0f); // Fallschwung mitnehmen
+    }
+
+    // This method is called by Water when the player leaves a water trigger.
+    public void ExitWater(Water water)
+    {
+        if (currentWater != water)
+            return;
+
+        currentWater = null;
+
+        // Nur zurücksetzen, wenn wir noch schwimmen (z.B. nicht, wenn wir per Leiter rausklettern)
+        if (movementMode == MovementMode.Swimming)
+            movementMode = MovementMode.Walking;
     }
 
     // This method reads the movement input and returns it as a Vector2.
@@ -120,8 +163,13 @@ public class Player : MonoBehaviour
     {
         if (canMoveVertically)
         {
-            float targetSpeed = verticalInput * maxSpeed;
-            velocity.y = targetSpeed;
+            velocity.y = verticalInput * maxSpeed;
+
+            if (movementMode == MovementMode.Swimming)
+            {
+                velocity.y += splashVelocity + buoyancySpeed;
+                splashVelocity = Mathf.MoveTowards(splashVelocity, 0f, splashDrag * deltaTime);
+            }
         }
         else if (controller.isGrounded && velocity.y < 0f)
         {
@@ -129,6 +177,47 @@ public class Player : MonoBehaviour
         }
 
         velocity.y += gravity * deltaTime;
+
+        // Weich auf Schwimmhöhe einpendeln, nicht darüber hinaus
+        if (movementMode == MovementMode.Swimming && currentWater != null)
+        {
+            float floatLevel = currentWater.SurfaceY - surfaceOffset;
+            float maxUpSpeed = (floatLevel - transform.position.y) * settleSpeed;
+            velocity.y = Mathf.Min(velocity.y, maxUpSpeed);
+        }
+    }
+
+    // This method decides whether the player is falling into water (Arschbombe).
+    private void UpdateCannonball()
+    {
+        if (movementMode == MovementMode.Swimming ||
+            movementMode == MovementMode.Climbing ||
+            controller.isGrounded)
+        {
+            isCannonballing = false;
+            return;
+        }
+
+        if (isCannonballing || velocity.y >= fallThreshold)
+            return;
+
+        isCannonballing = IsWaterBelow();
+    }
+
+    // This method checks if there is water below the player with no ground in between.
+    private bool IsWaterBelow()
+    {
+        Vector3 origin = transform.position;
+
+        if (!Physics.Raycast(origin, Vector3.down, out RaycastHit waterHit,
+                waterCheckDistance, waterLayer, QueryTriggerInteraction.Collide))
+            return false;
+
+        // Liegt Boden zwischen Spieler und Wasser? Dann keine Arschbombe.
+        bool groundInBetween = Physics.Raycast(origin, Vector3.down,
+            waterHit.distance, groundLayer, QueryTriggerInteraction.Ignore);
+
+        return !groundInBetween;
     }
 
     // This method rotates the character to face the direction of movement.
@@ -187,6 +276,7 @@ public class Player : MonoBehaviour
         // Climbing     =   2
         // Crouching    =   3
         animator.SetInteger(animMode, mode);
+        animator.SetBool(animCannonball, isCannonballing);
     }
 
     // This method calculates the movement speed based on the current movement mode and velocity.

@@ -7,39 +7,42 @@ public class Ladder : MonoBehaviour
 
     private void Update()
     {
-        if (player == null)
+        if (player == null || !isPlayerInArea)
             return;
 
-        if (isPlayerInArea && player.climbAction.action.triggered)
+        if (player.climbAction.action.triggered)
         {
-
-            if (player != null)
+            if (player.movementMode == MovementMode.Climbing && player.controller.isGrounded)
             {
-                if (player.movementMode == MovementMode.Climbing && player.controller.isGrounded)
-                {
-                    player.movementMode = MovementMode.Walking;
+                player.movementMode = MovementMode.Walking;
             }
-                else
-                {
-                    player.movementMode = MovementMode.Climbing;
-                }
+            else
+            {
+                player.movementMode = MovementMode.Climbing;
             }
         }
     }
 
     private void OnTriggerEnter(Collider other)
     {
-        player = other.GetComponent<Player>();
-        isPlayerInArea = player != null;
+        Player p = other.GetComponent<Player>();
+        if (p == null)
+            return;
+
+        player = p;
+        isPlayerInArea = true;
     }
 
     private void OnTriggerExit(Collider other)
     {
-        isPlayerInArea = false;
-        if (player != null)
-        {
+        if (player == null || other.GetComponent<Player>() != player)
+            return;
+
+        // Nur zurücksetzen, wenn der Spieler gerade klettert (nicht beim Schwimmen)
+        if (player.movementMode == MovementMode.Climbing)
             player.movementMode = MovementMode.Walking;
-        }
+
+        isPlayerInArea = false;
         player = null;
     }
 }
