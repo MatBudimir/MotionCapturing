@@ -5,7 +5,7 @@ public class Water : MonoBehaviour
 {
     private BoxCollider waterCollider;
 
-    // Höhe der Wasseroberfläche in Weltkoordinaten
+    // Hï¿½he der Wasseroberflï¿½che in Weltkoordinaten
     public float SurfaceY => waterCollider.bounds.max.y;
 
     private void Awake()
@@ -29,14 +29,14 @@ public class Water : MonoBehaviour
     }
 
     // Zeigt den Wasserbereich im Editor immer als blauen Kasten an
-    private void OnDrawGizmos()
-    {
-        BoxCollider box = GetComponent<BoxCollider>();
-        if (box == null)
-            return;
+    // private void OnDrawGizmos()
+    // {
+    //     BoxCollider box = GetComponent<BoxCollider>();
+    //     if (box == null)
+    //         return;
 
-        Gizmos.color = new Color(0f, 0.5f, 1f, 0.3f);
-        Gizmos.matrix = transform.localToWorldMatrix;
-        Gizmos.DrawCube(box.center, box.size);
-    }
+    //     Gizmos.color = new Color(0f, 0.5f, 1f, 0.3f);
+    //     Gizmos.matrix = transform.localToWorldMatrix;
+    //     Gizmos.DrawCube(box.center, box.size);
+    // }
 }
