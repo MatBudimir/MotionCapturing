@@ -23,13 +23,14 @@ public class Player : MonoBehaviour
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private float fallThreshold = -3f;
     [SerializeField] private float waterCheckDistance = 50f;
+    [SerializeField] private float groundCheckDistance = 1f;
 
     [Header("Swimming")]
-    [SerializeField] private float surfaceOffset = 1.2f; // wie tief der Pivot unter der Oberfläche schwimmt
-    [SerializeField] private float settleSpeed = 5f;      // wie schnell er sich auf Schwimmhöhe einpendelt
+    [SerializeField] private float surfaceOffset = 1.2f; // wie tief der Pivot unter der Oberflï¿½che schwimmt
+    [SerializeField] private float settleSpeed = 5f;      // wie schnell er sich auf Schwimmhï¿½he einpendelt
     [SerializeField] private float splashDrag = 15f;      // wie schnell der Eintauchschwung abgebremst wird
     [SerializeField] private float buoyancySpeed = 1.5f;  // wie schnell er von selbst nach oben treibt
-    [SerializeField] private float swimTilt = 15f;        // Neigung im Wasser in Grad, Kopf höher als Beine
+    [SerializeField] private float swimTilt = 15f;        // Neigung im Wasser in Grad, Kopf hï¿½her als Beine
 
     private float splashVelocity;
 
@@ -83,14 +84,23 @@ public class Player : MonoBehaviour
 
         if (canToggleCrouch && crouchAction != null && crouchAction.action != null && crouchAction.action.triggered)
         {
-            if (movementMode == MovementMode.Crouching)
-            {
-                movementMode = MovementMode.Walking;
-            }
-            else
-            {
-                movementMode = MovementMode.Crouching;
-            }
+            HandleCrouch();
+        }
+    }
+
+    public void HandleCrouch()
+    {
+        if (movementMode == MovementMode.Crouching && IsGroundAbove() == true)
+        {
+            movementMode = MovementMode.Walking;
+            controller.height = 4;
+            controller.center = new Vector3(0f, 1f, 0f);
+        }
+        else
+        {
+            movementMode = MovementMode.Crouching;
+            controller.height = 2;
+            controller.center = new Vector3(0f, 0f, 0f);
         }
     }
 
@@ -110,7 +120,7 @@ public class Player : MonoBehaviour
 
         currentWater = null;
 
-        // Nur zurücksetzen, wenn wir noch schwimmen (z.B. nicht, wenn wir per Leiter rausklettern)
+        // Nur zurï¿½cksetzen, wenn wir noch schwimmen (z.B. nicht, wenn wir per Leiter rausklettern)
         if (movementMode == MovementMode.Swimming)
             movementMode = MovementMode.Walking;
     }
@@ -179,7 +189,7 @@ public class Player : MonoBehaviour
 
         velocity.y += gravity * deltaTime;
 
-        // Weich auf Schwimmhöhe einpendeln, nicht darüber hinaus
+        // Weich auf Schwimmhï¿½he einpendeln, nicht darï¿½ber hinaus
         if (movementMode == MovementMode.Swimming && currentWater != null)
         {
             float floatLevel = currentWater.SurfaceY - surfaceOffset;
@@ -219,6 +229,13 @@ public class Player : MonoBehaviour
             waterHit.distance, groundLayer, QueryTriggerInteraction.Ignore);
 
         return !groundInBetween;
+    }
+
+    private bool IsGroundAbove()
+    {
+        Vector3 origin = transform.position;
+
+        return !Physics.Raycast(origin, Vector3.up, groundCheckDistance, groundLayer, QueryTriggerInteraction.Ignore);
     }
 
     // This method rotates the character to face the direction of movement.
