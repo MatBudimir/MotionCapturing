@@ -9,6 +9,8 @@ public class Player : MonoBehaviour
     [SerializeField] private InputActionReference moveAction;
     [SerializeField] public InputActionReference climbAction;
     [SerializeField] public InputActionReference crouchAction;
+    [SerializeField] public InputActionReference gunAction;
+    [SerializeField] private GameObject gunMesh;
 
     [Header("Movement Modes")]
     public MovementMode movementMode = MovementMode.Walking;
@@ -39,6 +41,7 @@ public class Player : MonoBehaviour
     private static readonly int animSpeed = Animator.StringToHash("Speed");
     private static readonly int animMode = Animator.StringToHash("MovementMode");
     private static readonly int animCannonball = Animator.StringToHash("Cannonball");
+    private static readonly int animGun = Animator.StringToHash("Gun");
 
     public CharacterController controller;
     private Vector2 velocity;
@@ -46,6 +49,7 @@ public class Player : MonoBehaviour
 
     private Water currentWater;
     private bool isCannonballing;
+    private bool isHoldingGun;
 
     private void Awake()
     {
@@ -77,6 +81,7 @@ public class Player : MonoBehaviour
 
         RotateCharacter(deltaTime);
         UpdateCannonball();
+        UpdateGun();
         UpdateAnimator(deltaTime);
 
         // Ducken nur an Land erlauben, nicht beim Klettern oder Schwimmen
@@ -101,6 +106,30 @@ public class Player : MonoBehaviour
             movementMode = MovementMode.Crouching;
             controller.height = 2;
             controller.center = new Vector3(0f, 0f, 0f);
+        }
+    }
+
+
+    public void UpdateGun()
+    {
+        bool canHoldGun = movementMode == MovementMode.Walking || movementMode == MovementMode.Crouching;
+
+        if (canHoldGun && isHoldingGun == false && gunAction.action.triggered)
+        {
+            isHoldingGun = true;
+            gunMesh.SetActive(true);
+
+        }
+        else if (canHoldGun && isHoldingGun == true && gunAction.action.triggered)
+        {
+            isHoldingGun = false;
+            gunMesh.SetActive(false);
+        }
+
+        if (!canHoldGun)
+        {
+            isHoldingGun = false;
+            gunMesh.SetActive(false);
         }
     }
 
@@ -300,6 +329,7 @@ public class Player : MonoBehaviour
         // Crouching    =   3
         animator.SetInteger(animMode, mode);
         animator.SetBool(animCannonball, isCannonballing);
+        animator.SetBool(animGun, isHoldingGun);
     }
 
     // This method calculates the movement speed based on the current movement mode and velocity.

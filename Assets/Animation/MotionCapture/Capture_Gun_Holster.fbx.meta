@@ -1,0 +1,878 @@
+fileFormatVersion: 2
+guid: afd283a324ce36d4990dec3334fc0f43
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip 'Matej_Holster_Weapon_23_11_022_FBX' has import
+      animation warnings that might lower retargeting quality:\nNote: Activate translation
+      DOF on avatar to improve retargeting quality.\n\t'Matej 001_Spine' has translation
+      animation that will be discarded.\n\t'Matej 001_Spine1' has translation animation
+      that will be discarded.\n\t'Matej 001_Neck' has translation animation that
+      will be discarded.\n\t'Matej 001_Head' has translation animation that will
+      be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Holster_Gun
+      takeName: Matej_Holster_Weapon_23_11_022_FBX
+      internalID: 4929662385555412639
+      firstFrame: 6331
+      lastFrame: 6516
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Matej 001_Hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftUpLeg
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightUpLeg
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftLeg
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightLeg
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftFoot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightFoot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftShoulder
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightShoulder
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftForeArm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightForeArm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftToeBase
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightToeBase
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandThumb1
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandThumb2
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandThumb3
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandIndex1
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandIndex2
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandIndex3
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandMiddle1
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandMiddle2
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandMiddle3
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandRing1
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandRing2
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandRing3
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandPinky1
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandPinky2
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_LeftHandPinky3
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandThumb1
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandThumb2
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandThumb3
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandIndex1
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandIndex2
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandIndex3
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandMiddle1
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandMiddle2
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandMiddle3
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandRing1
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandRing2
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandRing3
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandPinky1
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandPinky2
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Matej 001_RightHandPinky3
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Capture_Gun_Holster(Clone)
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_Hips
+      parentName: Capture_Gun_Holster(Clone)
+      position: {x: 0, y: 0.91563386, z: 0.07635196}
+      rotation: {x: -0.0038176826, y: -0.010177673, z: 0.004557322, w: 0.99993056}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_Spine
+      parentName: Matej 001_Hips
+      position: {x: 0.0000000025029294, y: 0.07904588, z: -9.895302e-10}
+      rotation: {x: 0.009451388, y: -0.0055545024, z: 0.0007999737, w: 0.9999396}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_Spine1
+      parentName: Matej 001_Spine
+      position: {x: -0.0000000016298145, y: 0.20482244, z: 6.9849193e-10}
+      rotation: {x: -0.033638906, y: -0.0054179556, z: 0.003914774, w: 0.9994117}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_Neck
+      parentName: Matej 001_Spine1
+      position: {x: 2.3283064e-10, y: 0.22135527, z: 0}
+      rotation: {x: 0.036935322, y: -0.0003365727, z: -0.00013331784, w: 0.9993176}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_Head
+      parentName: Matej 001_Neck
+      position: {x: 2.3283064e-10, y: 0.14559601, z: 0.018874403}
+      rotation: {x: 0.012064243, y: -0.00036622697, z: 0.0020668546, w: 0.999925}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_HeadEnd
+      parentName: Matej 001_Head
+      position: {x: -0, y: 0.188744, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftShoulder
+      parentName: Matej 001_Spine1
+      position: {x: -0.03771991, y: 0.16321811, z: -0.0015447818}
+      rotation: {x: 0.005871122, y: -0.068102315, z: -0.08569085, w: 0.9939742}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftArm
+      parentName: Matej 001_LeftShoulder
+      position: {x: -0.1181654, y: -0.000000037252903, z: 0}
+      rotation: {x: -0.049071275, y: 0.1063011, z: 0.06576887, w: 0.9909423}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftForeArm
+      parentName: Matej 001_LeftArm
+      position: {x: -0.2650627, y: 0.000000022351742, z: -0.000000007450581}
+      rotation: {x: -0.015176427, y: 0.0022811654, z: 0.0051621557, w: 0.9998689}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHand
+      parentName: Matej 001_LeftForeArm
+      position: {x: -0.27290174, y: 0.000000031664968, z: -0.000000011175871}
+      rotation: {x: -0.0015955903, y: 0.08148585, z: -0.017630227, w: 0.9965173}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandThumb1
+      parentName: Matej 001_LeftHand
+      position: {x: -0.019723747, y: -0.022413384, z: 0.031378675}
+      rotation: {x: 0.3638345, y: 0.35323152, z: -0.113069996, w: 0.85443974}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandThumb2
+      parentName: Matej 001_LeftHandThumb1
+      position: {x: -0.029789783, y: -0.000000008381903, z: -0.000000029802322}
+      rotation: {x: -0.0000005066393, y: -0.02039706, z: 0.020395555, w: 0.99958396}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandThumb3
+      parentName: Matej 001_LeftHandThumb2
+      position: {x: -0.025461556, y: 0.000000024214387, z: -0.000000007450581}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LThumb3End
+      parentName: Matej 001_LeftHandThumb3
+      position: {x: -0.02402862, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandIndex1
+      parentName: Matej 001_LeftHand
+      position: {x: -0.08068808, y: 0.000000029802322, z: 0.031378694}
+      rotation: {x: 0.15643449, y: 0.0000000065192585, z: -0.000000009313226, w: 0.98768836}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandIndex2
+      parentName: Matej 001_LeftHandIndex1
+      position: {x: -0.044826686, y: -0.000000031664968, z: 0.0000000037252903}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandIndex3
+      parentName: Matej 001_LeftHandIndex2
+      position: {x: -0.022413353, y: 0.00000004284084, z: -0.0000000013969839}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LIndex3End
+      parentName: Matej 001_LeftHandIndex3
+      position: {x: -0.021151971, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandMiddle1
+      parentName: Matej 001_LeftHand
+      position: {x: -0.08068808, y: -0.000000034458935, z: 0.010399789}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandMiddle2
+      parentName: Matej 001_LeftHandMiddle1
+      position: {x: -0.04930938, y: -0.0000000018626451, z: -0.0000000018626451}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandMiddle3
+      parentName: Matej 001_LeftHandMiddle2
+      position: {x: -0.02689603, y: -0.000000044470653, z: -0.000000013038516}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LMiddle3End
+      parentName: Matej 001_LeftHandMiddle3
+      position: {x: -0.025382292, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandRing1
+      parentName: Matej 001_LeftHand
+      position: {x: -0.076205395, y: -0.000000024214387, z: -0.0103998035}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandRing2
+      parentName: Matej 001_LeftHandRing1
+      position: {x: -0.044826686, y: -0.000000030267984, z: -0.000000007450581}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandRing3
+      parentName: Matej 001_LeftHandRing2
+      position: {x: -0.022413353, y: 0.000000041676685, z: 0.000000011175871}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LRing3End
+      parentName: Matej 001_LeftHandRing3
+      position: {x: -0.021151971, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandPinky1
+      parentName: Matej 001_LeftHand
+      position: {x: -0.07172271, y: -0.0000000018626451, z: -0.031378686}
+      rotation: {x: -0.15643445, y: -0.0000000065192576, z: 0.000000009313225, w: 0.98768836}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandPinky2
+      parentName: Matej 001_LeftHandPinky1
+      position: {x: -0.03586137, y: 0.000000017229468, z: 0.000000011175871}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftHandPinky3
+      parentName: Matej 001_LeftHandPinky2
+      position: {x: -0.017930655, y: 0.000000011175871, z: 0.000000010244548}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LPinky3End
+      parentName: Matej 001_LeftHandPinky3
+      position: {x: -0.01692156, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightShoulder
+      parentName: Matej 001_Spine1
+      position: {x: 0.03771991, y: 0.16321811, z: -0.0015447815}
+      rotation: {x: 0.0065047904, y: 0.062162828, z: 0.103869356, w: 0.9926252}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightArm
+      parentName: Matej 001_RightShoulder
+      position: {x: 0.11816544, y: 0.000000052154064, z: 0.0000000037252903}
+      rotation: {x: 0.06783253, y: -0.10145226, z: -0.09150267, w: 0.98829836}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightForeArm
+      parentName: Matej 001_RightArm
+      position: {x: 0.26506266, y: 0.000000011175871, z: -0.000000014901161}
+      rotation: {x: 0.008307423, y: 0.0037111386, z: -0.000030823518, w: 0.99995863}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHand
+      parentName: Matej 001_RightForeArm
+      position: {x: 0.2729017, y: 0.0000000037252903, z: 0}
+      rotation: {x: 0.0021048565, y: 0.03164512, z: 0.06372057, w: 0.9974637}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandThumb1
+      parentName: Matej 001_RightHand
+      position: {x: 0.019723726, y: -0.022413367, z: 0.0313787}
+      rotation: {x: 0.34891546, y: -0.33216873, z: 0.16340268, w: 0.86094224}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandThumb2
+      parentName: Matej 001_RightHandThumb1
+      position: {x: 0.029789759, y: -0.0000000069849193, z: 0.000000026077032}
+      rotation: {x: -0.0000002682207, y: 0.020392463, z: -0.020397998, w: 0.99958396}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandThumb3
+      parentName: Matej 001_RightHandThumb2
+      position: {x: 0.025461556, y: 0.000000008381903, z: -0.000000020489097}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RThumb3End
+      parentName: Matej 001_RightHandThumb3
+      position: {x: 0.02402862, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandIndex1
+      parentName: Matej 001_RightHand
+      position: {x: 0.08068808, y: 0.000000027939677, z: 0.031378694}
+      rotation: {x: 0.15643448, y: 0.0000000074505793, z: -0.0000000037252896, w: 0.98768836}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandIndex2
+      parentName: Matej 001_RightHandIndex1
+      position: {x: 0.0448267, y: 0.000000024214387, z: -0.00000001071021}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandIndex3
+      parentName: Matej 001_RightHandIndex2
+      position: {x: 0.022413338, y: -0.000000040978193, z: 0.000000019092113}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RIndex3End
+      parentName: Matej 001_RightHandIndex3
+      position: {x: 0.021151971, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandMiddle1
+      parentName: Matej 001_RightHand
+      position: {x: 0.08068807, y: -0.00000003632158, z: 0.010399801}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandMiddle2
+      parentName: Matej 001_RightHandMiddle1
+      position: {x: 0.049309388, y: 0.000000011175871, z: -0.000000009778887}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandMiddle3
+      parentName: Matej 001_RightHandMiddle2
+      position: {x: 0.026896028, y: -0.000000060070306, z: -0.0000000013969839}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RMiddle3End
+      parentName: Matej 001_RightHandMiddle3
+      position: {x: 0.025382292, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandRing1
+      parentName: Matej 001_RightHand
+      position: {x: 0.0762054, y: -0.000000057742, z: -0.010399794}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandRing2
+      parentName: Matej 001_RightHandRing1
+      position: {x: 0.0448267, y: 0.00000002514571, z: -0.0000000023283064}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandRing3
+      parentName: Matej 001_RightHandRing2
+      position: {x: 0.022413338, y: -0.000000045169145, z: 0.000000005820766}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RRing3End
+      parentName: Matej 001_RightHandRing3
+      position: {x: 0.021151971, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandPinky1
+      parentName: Matej 001_RightHand
+      position: {x: 0.07172272, y: 0.000000007450581, z: -0.031378694}
+      rotation: {x: -0.15643448, y: -0.000000002793967, z: 0.0000000037252899, w: 0.98768836}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandPinky2
+      parentName: Matej 001_RightHandPinky1
+      position: {x: 0.035861377, y: 0.000000041909516, z: 0.0000000041909516}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightHandPinky3
+      parentName: Matej 001_RightHandPinky2
+      position: {x: 0.017930705, y: -0.00000004307367, z: -0.0000000069849193}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RPinky3End
+      parentName: Matej 001_RightHandPinky3
+      position: {x: 0.01692156, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftUpLeg
+      parentName: Matej 001_Hips
+      position: {x: -0.09437201, y: 0.000000014784746, z: 0.0000000017462298}
+      rotation: {x: -0.048766743, y: -0.0020433841, z: -0.028991248, w: 0.9983873}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftLeg
+      parentName: Matej 001_LeftUpLeg
+      position: {x: 0.0000000055879354, y: -0.40498245, z: -0.000000007450581}
+      rotation: {x: 0.19926669, y: 4.656613e-10, z: -0.0000000016298144, w: 0.9799453}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftFoot
+      parentName: Matej 001_LeftLeg
+      position: {x: -0, y: -0.42999417, z: 0.000000014901161}
+      rotation: {x: -0.14341208, y: -0.017943593, z: 0.018127482, w: 0.98933434}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LeftToeBase
+      parentName: Matej 001_LeftFoot
+      position: {x: 0.0000000037252903, y: -0.061341807, z: 0.14155804}
+      rotation: {x: -0.0543898, y: -0.00000000334694, z: -0.0000000019645083, w: 0.9985198}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_LToeEnd
+      parentName: Matej 001_LeftToeBase
+      position: {x: -0, y: 0, z: 0.0377488}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightUpLeg
+      parentName: Matej 001_Hips
+      position: {x: 0.094372004, y: -0.000000014726538, z: -0.0000000016298145}
+      rotation: {x: -0.02083902, y: 0.0040403274, z: 0.02403043, w: 0.99948585}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightLeg
+      parentName: Matej 001_RightUpLeg
+      position: {x: -0.0000000055879354, y: -0.40498236, z: 0}
+      rotation: {x: 0.15462469, y: 6.9849176e-10, z: -0.000000004365574, w: 0.9879733}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightFoot
+      parentName: Matej 001_RightLeg
+      position: {x: -0.0000000055879354, y: -0.4299941, z: 0}
+      rotation: {x: -0.12887666, y: 0.024017511, z: -0.020547973, w: 0.9911568}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RightToeBase
+      parentName: Matej 001_RightFoot
+      position: {x: -0.0000000018626451, y: -0.0613418, z: 0.141558}
+      rotation: {x: -0.045840114, y: -5.820767e-10, z: 4.179129e-10, w: 0.9989488}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Matej 001_RToeEnd
+      parentName: Matej 001_RightToeBase
+      position: {x: -0, y: 0, z: 0.0377488}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
